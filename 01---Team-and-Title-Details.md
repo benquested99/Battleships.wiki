@@ -2,4 +2,5 @@
 
 ### Team Members:
 Kenneth Tanu - 101631142
-Thar
+Tharushi Amanda - 102409816
+Ben Quested - 102105981
