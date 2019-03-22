@@ -1,0 +1,1 @@
+Describing the rules of the game as in the way the player work in the game, and the results that cause in the players moves.
