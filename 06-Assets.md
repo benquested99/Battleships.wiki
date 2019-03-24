@@ -9,7 +9,9 @@ The assets required for the battleship game play are as follow:
 
 ## Audio
 1.Oceanic waves and moving ships.
+
 2.Sound of firing weapons.
+
 3.Destruction of the ships with a huge noise.
 
 These assets are required to give the game a much more realistic and immersive feel.
