@@ -2,7 +2,9 @@
 The assets required for the battleship game play are as follow:
 ## Graphics
 1.Images of ocean in the background.
+
 2.Images of ships in the foreground.
+
 3.Projectile motion of the missiles on launching and fire upon the destruction of the ships.
 
 ## Audio
