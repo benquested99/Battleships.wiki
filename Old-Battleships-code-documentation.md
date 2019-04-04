@@ -225,4 +225,88 @@ _Public Sub DrawSettingsMenu_
 
 _Private Sub DrawButtons_
 - Draw the buttons associated with a top level menu.
+- Menu: The index of the menu to draw
 
+_Private Sub DrawButtons_
+- Draws the menu at the indicated level.
+- Menu: The menu to draw
+- level: The level (height) of a menu
+- xOffset: The offset of the menu
+- The menu text comes from the _menuStructure field. The level indicates the height of the menu, to enable sub menus. The xOffset repositions the menu horizontally to allow the submenus to be positioned correctly.
+
+_Private Function IsMouseOverButton_
+- Determined if the mouse is over one of the button in the main menu.
+- Button: the index of the button to check
+- Returns true if the mouse is over that button
+
+_Private Function IsMouseOverButton_
+- Determined if the mouse is over one of the button in the main menu.
+- Button: the index of the button to check
+- level: The level (height) of a menu
+- xOffset: The offset of the menu
+- Returns true if the mouse is over that button
+
+_Private Sub PerformMenuAction_
+- A button has been clicked, perform the associated action.
+- Menu: the menu that has been clicked
+- Button: the index of the button that was clicked
+
+_Private Sub PerformMainMenuAction_
+- The main menu was clicked, perform the button's action.
+- Button: the index of the button that was clicked
+
+_Private Sub PerformSetupMenuAction_
+- The setup menu was clicked, perform the button's action.
+- Button: the index of the button that was clicked
+
+_Private Sub PerformGameMenuAction_
+- The Game menu was clicked, perform the button's action.
+- Button: the index of the button that was clicked
+
+-----------------------------------------------------------------------
+**UtilityFunctions.VB**
+- This includes a number of utility methods for drawing and interacting with the Mouse.
+
+_Public Function IsMouseInRectangle_
+- Determines if the mouse is in a given rectangle.
+- X: the x location to check
+- Y: the y location to check
+- Width: the width to check
+- Height: the height to check
+- Returns true if the mouse is in the area checked
+
+_Public Sub DrawField_
+- Draws a large field using the grid and the indicated player's ships.
+- Grid: the grid to draw
+- ThePlayer: the players ships to show
+- ShowShips: indicates if the ships should be shown
+
+_Public Sub DrawSmallField_
+- Draws a small field, showing the attacks made and the locations of the player's ships
+- Grid: the grid to show
+- ThePlayer: the player to show the ships of
+
+_Private Sub DrawCustomField_
+- Draws the player's grid and ships.
+- grid: the grid to show
+- thePlayer: the player to show the ships of
+- small: true if the small grid is shown
+- showShips: true if ships are to be shown
+- left: the left side of the grid
+- top: the top of the grid
+- width: the width of the grid
+- height: the height of the grid
+- cellWidth: the width of each cell
+- cellHeight: the height of each cell
+- cellGap: the gap between the cells
+
+_Public Property Message_
+- The message to display
+- Value: The message to display
+- Returns the message to display
+
+_Public Sub DrawMessage_
+- Draws the message to the screen
+
+_Public Sub DrawBackground_
+- Draws the background for the current state of the game
