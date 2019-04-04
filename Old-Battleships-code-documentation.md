@@ -174,8 +174,8 @@ _Private Sub LoadScores_
 _Private Sub  SaveScores_
 - Saves the scores back to the highscores text file.
 - The format is
-  # of scores
-  NNNSSS
+  "# of scores
+  NNNSSS"
   Where NNN is the name and SSS is the score
 
 _Private Sub DrawHighScores_
