@@ -167,8 +167,8 @@ _Public Function CompareTo_
 _Private Sub LoadScores_
 - Loads the scores from the highscores text file.
 - The format is
-  # of scores
-  NNNSSS
+  "# of scores
+  NNNSSS"
   Where NNN is the name and SSS is the score
 
 _Private Sub  SaveScores_
