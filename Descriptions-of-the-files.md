@@ -47,4 +47,6 @@ Tile.vb – Tile knows the location, the row and the column in the grid and if t
 
 TileView.vb – It keeps the values that are visible for a given title. It makes the sea visible to the viewer by masking a ship. And also make the viewer aware that the site was attacked but it was missed. And also they can view ships at this site. And also it makes the viewer aware that the site was attacked and a ship was hit.
 
+Important: All the files are required for the program to be build and run.
+
 
