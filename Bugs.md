@@ -19,4 +19,4 @@ FIXED - see above.
 
 * There is no difference in the AI with difficulty levels
 
-Note: With how the game works there's no way for anyone to click on tiles that have been clicked before, which was the main way of differentiating between hard and medium. That being the case they may need to be revised somewhat, but easy difficulty is just medium difficulty so maybe that can be fixed.
+Note: With how the game works there's no way for anyone to click on tiles that have been clicked before, which was the main way of differentiating between hard and medium. That being the case they may need to be revised somewhat. But easy difficulty is AIHardPlayer by default, which needs to be fixed.
