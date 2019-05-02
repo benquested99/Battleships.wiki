@@ -9,5 +9,6 @@ FIXED - resources folder wasn't replaced, now it is
 
 * When moving ships on the game setup screen the ship moves to a point 2 squares down from the actual click
 * Also ships can't be placed vertically and the pressing the button to switch the orientation does nothing
+-- Pressing the up or down key still convert the ship to vertical orientation
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
 * There is no difference in the AI with difficulty levels
