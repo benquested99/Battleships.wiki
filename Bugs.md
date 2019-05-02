@@ -18,3 +18,5 @@ FIXED - some code was commented out in DeploymentController.CS. Uncommenting the
 FIXED - see above.
 
 * There is no difference in the AI with difficulty levels
+
+Note: With how the game works there's no way for anyone to click on tiles that have been clicked before, which was the main way of differentiating between difficulties. If that's out the window then the difficulties will probably need to be revised somewhat.
