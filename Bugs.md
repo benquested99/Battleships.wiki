@@ -11,7 +11,7 @@ FIXED - resources folder wasn't replaced, now it is
 * Also ships can't be placed vertically and the pressing the button to switch the orientation does nothing
 -- Pressing the up or down key still convert the ship to vertical 
 
-FIXED - some code was commented out in DeploymentController.CS. Uncommenting them and adding GameResources. to the gamefont solved the issue.
+FIXED - some code was commented out in DeploymentController.CS. Uncommenting them and adding GameResources. to the gamefont solved the issue.//Not fixed, pressing either of the orientation buttons just puts it to the left orientation and then does nothing.
 
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
 * There is no difference in the AI with difficulty levels
