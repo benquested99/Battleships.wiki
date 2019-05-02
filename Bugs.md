@@ -7,15 +7,15 @@ Bug list:
 
 FIXED - resources folder wasn't replaced, now it is
 
-* When moving ships on the game setup screen the ship moves to a point 2 squares down from the actual click
 * Also ships can't be placed vertically and the pressing the button to switch the orientation does nothing
 -- Pressing the up or down key still convert the ship to vertical 
 
-FIXED - some code was commented out in DeploymentController.CS. Uncommenting them and adding GameResources. to the gamefont solved the issue.//Not fixed, pressing either of the orientation buttons just puts it to the left orientation and then does nothing. Turns out uncommenting the code and making it work did nothing to the functionality -- FIXED for real, in DeploymentController the equation for row in the DoDeployClick didn't take into account field_top, unlike how col accounted for field_left.
+FIXED - some code was commented out in DeploymentController.CS. Uncommenting them and adding GameResources. to the gamefont solved the issue.//Not fixed, pressing either of the orientation buttons just puts it to the left orientation and then does nothing. Turns out uncommenting the code and making it work did nothing to the functionality
 
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
+* When moving ships on the game setup screen the ship moves to a point 2 squares down from the actual click
 
-FIXED - see above.
+FIXED, in DeploymentController the equation for row in the DoDeployClick didn't take into account field_top, unlike how col accounted for field_left.
 
 * There is no difference in the AI with difficulty levels
 
