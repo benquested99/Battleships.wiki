@@ -14,4 +14,7 @@ FIXED - resources folder wasn't replaced, now it is
 FIXED - some code was commented out in DeploymentController.CS. Uncommenting them and adding GameResources. to the gamefont solved the issue.//Not fixed, pressing either of the orientation buttons just puts it to the left orientation and then does nothing. Turns out uncommenting the code and making it work did nothing to the functionality -- FIXED for real, in DeploymentController the equation for row in the DoDeployClick didn't take into account field_top, unlike how col accounted for field_left.
 
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
+
+FIXED - see above.
+
 * There is no difference in the AI with difficulty levels
