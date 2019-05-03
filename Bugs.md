@@ -24,5 +24,5 @@ Note: With how the game works there's no way for anyone to click on tiles that h
 * When the AI destroys the player's Battleship, the text "AI has destroyed the enemy ship" is shown. Should read "AI has destroyed your ship".
 
 * Code for Easy AI is missing from the code
-
+* Pressing on a square that has already been shot won't take another shot but will increment the shot counter.
 
