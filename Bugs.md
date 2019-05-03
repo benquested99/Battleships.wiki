@@ -20,3 +20,9 @@ Bug list:
 * There is no difference in the AI with difficulty levels
 
 Note: With how the game works there's no way for anyone to click on tiles that have been clicked before, which was the main way of differentiating between hard and medium. That being the case they may need to be revised somewhat. But easy difficulty just defaults to AIHardPlayer, which needs to be fixed.
+
+* When the AI destroys the player's Battleship, the text "AI has destroyed the enemy ship" is shown. Should read "AI has destroyed your ship".
+
+* Code for Easy AI is missing from the code
+
+
