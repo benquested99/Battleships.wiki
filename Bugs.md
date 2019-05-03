@@ -26,3 +26,7 @@ Note: With how the game works there's no way for anyone to click on tiles that h
 * Code for Easy AI is missing from the code
 * Pressing on a square that has already been shot won't take another shot but will increment the shot counter.
 
+BUGS THAT NEED TO BE WORKED ON
+- Pressing orientation buttons doesn't do anything
+- Shots counter still increment when pressing on a square that's already been shot
+
