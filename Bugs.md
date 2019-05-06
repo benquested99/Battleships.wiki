@@ -11,6 +11,7 @@ Bug list:
 -- Pressing the up or down key still convert the ship to vertical 
 
 //NOT FIXED, pressing either of the orientation buttons just puts it to the left orientation and then does nothing. Turns out uncommenting the code and making it work did nothing to the functionality
+> FIXED - The handler for the button press was putting the orientation to LeftRight instead of UpDown.
 
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
 * When moving ships on the game setup screen the ship moves to a point 2 squares down from the actual click
