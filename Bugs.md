@@ -14,6 +14,7 @@ Bug list:
 > FIXED - The handler for the button press was putting the orientation to LeftRight instead of UpDown.
 
 * Pressing any button also seems to be counted as a click on the board and will move ships 2 squares under the click
++
 * When moving ships on the game setup screen the ship moves to a point 2 squares down from the actual click
 
 > FIXED, in DeploymentController the equation for row in the DoDeployClick didn't take into account field_top, unlike how col accounted for field_left.
@@ -27,7 +28,8 @@ Note: With how the game works there's no way for anyone to click on tiles that h
 * Code for Easy AI is missing from the code
 * Pressing on a square that has already been shot won't take another shot but will increment the shot counter.
 
-BUGS THAT NEED TO BE WORKED ON
 - Pressing orientation buttons doesn't do anything
-- Shots counter still increment when pressing on a square that's already been shot
+>Fixed, in DeploymentController where the upkey or downkey now affect the left and right movement.
 
+- Shots counter still increment when pressing on a square that's already been shot.
+>Fixed, added an if statment so when a box has already been attacked the counter will not increase for attacking that same box.
